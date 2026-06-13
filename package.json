@@ -1,0 +1,42 @@
+{
+  "name": "jenga-hub",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:push": "npx dotenv -e .env.local -- npx drizzle-kit push",
+    "db:seed": "npx dotenv -e .env.local -- npx tsx lib/db/seed.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^3.0.84",
+    "@ai-sdk/react": "^3.0.206",
+    "@clerk/nextjs": "^5.7.2",
+    "@neondatabase/serverless": "^0.10.4",
+    "ai": "^6.0.204",
+    "clsx": "^2.1.1",
+    "drizzle-orm": "^0.30.10",
+    "next": "14.2.15",
+    "react": "^18",
+    "react-dom": "^18",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "tailwind-merge": "^2.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "autoprefixer": "^10.0.1",
+    "dotenv": "^17.4.2",
+    "drizzle-kit": "^0.21.4",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.15",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "tsx": "^4.19.1",
+    "typescript": "^5"
+  }
+}
